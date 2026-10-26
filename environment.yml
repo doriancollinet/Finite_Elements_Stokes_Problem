@@ -1,0 +1,16 @@
+# Runtime environment for the TP.
+# Create the environment with:
+#   conda env create -f environment.yml
+# Then activate it with:
+#   conda activate tp-python
+# To add the development tools (mypy, ruff, scipy-stubs), see environment-dev.yml.
+name: tp-python
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.13
+  - python-gmsh
+  - jupyterlab
+  - matplotlib
+  - numpy
+  - scipy

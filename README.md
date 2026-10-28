@@ -131,3 +131,94 @@ Première installation
    - Vérifiez que le résultat correspond à `test.pdf`.
 
 **Note :** Pour les prochaines sessions, il suffit de faire : `cd /chemin/vers/TP-python` puis `uv run jupyter-lab`.
+
+--- 
+
+## 🛠️ Prerequisites
+
+⚠️ Access Note: This repository is private. You must send your GitHub username to github.com/doriancollinet to be added as a collaborator before you can clone the project or push your changes.
+
+Before you start, make sure you have the following installed on your Windows machine:
+1. **Python 3**
+2. **Git for Windows** (Ensure you selected "Use Visual Studio Code as Git's default editor" during installation)
+Download the installer on the following link (Standalone installer, and usually "Git for Windows/x64 Setup"):
+
+    https://git-scm.com/install/
+    
+    Then run the installer. Be careful, you have to select some specific options :
+    - Selected "Use Visual Studio Code as Git's default editor",
+    - Check "Override the default branch name for new repositories" and specify "main",
+    - Check "Git from the command line and also from 3-rd party software",
+    - Check "Checkout Windows-style, commit Unix-style line endings",
+    - Check "Use MinTTY (...)",
+    - Check "Merge".
+
+3. **Visual Studio Code (VS Code)**
+
+
+---
+
+## ⚙️ Initial Setup (To be done only once)
+
+Open the directory where you want the project to be (later a new directory will be created here for all the python code), Open **VS Code**, open a new **Git Bash** terminal, then follow these steps:
+
+**1. Clone the repository**
+
+Download the project to your local machine:
+
+    git clone https://github.com/doriancollinet/IPT_ShakenSodaSyndrome.git
+    cd IPT_ShakenSodaSyndrome
+
+**2. Create the virtual environment**
+
+We use a virtual environment to keep our library versions synchronized and avoid conflicts. Use VS Code to create a .venv environment :
+- Ctrl + Shift + P,
+- Then use the recommended option.
+
+*(You should see `(.venv)` appear at the beginning of your terminal prompt).*
+
+**3. Install the dependencies**
+
+Install the exact library versions required for this project:
+
+    pip install -r requirements.txt
+
+---
+
+## 🔄 Daily Workflow
+
+Always use a **Git Bash** terminal with your `(.venv)` activated.
+
+### 1. Before you start coding (Sync)
+Always pull the latest changes from the team before making your own:
+
+    git pull
+
+### 2. After you finish coding (Save & Share)
+Send your work to the shared repository:
+
+    git add .
+    git commit -m "Add a short, descriptive message of what you changed"
+    git push
+
+---
+
+## 📦 Adding a New Library
+
+If you need to install a new library (e.g., `scipy`) while working, follow this procedure so everyone else gets it too:
+
+1. Install it in your active environment:
+
+    pip install scipy
+
+2. Update the "recipe" file:
+
+    pip freeze > requirements.txt
+
+3. Share the updated file with the team:
+
+    git add requirements.txt
+    git commit -m "Add scipy to requirements"
+    git push
+
+*(Your teammates will just need to run `git pull` and `pip install -r requirements.txt` to get the new library).*

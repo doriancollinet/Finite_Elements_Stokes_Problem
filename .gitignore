@@ -1,3 +1,27 @@
+# Environnements virtuels (par sécurité)
+.venv/
+venv/
+
+# Fichiers temporaires générés par Python
+__pycache__/
+*.pyc
+
+# Fichiers de configuration personnels de VS Code
+.vscode/
+
+# Fichiers contenant des variables secrètes ou des mots de passe
+.env
+
+# Fichiers systèmes Windows/Mac
+.DS_Store
+Thumbs.db
+
+# Bloquer les fichiers vidéo
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Fichiers locaux
 TP1*.ipynb
 test.pdf
-.venv/

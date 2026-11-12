@@ -26,3 +26,6 @@ Thumbs.db
 TP1*.ipynb
 test.pdf
 test.ipynb
+
+# Fichiers pdf
+*.pdf

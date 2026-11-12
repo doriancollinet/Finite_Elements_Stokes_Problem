@@ -3,6 +3,10 @@
 Ce dossier contient les supports pratiques pour les TPs du cours de méthode des éléments finis.
 Les TPs utilisent **Jupyter Notebook** pour une approche interactive (visualisation des maillages, solutions, etc.).
 
+## Sommaire / Table of Contents
+- [Installation (Français)](#installation)
+- [English Section : Prerequisites & Setup](#️-prerequisites)
+
 ## Installation
 
 Choisissez **une seule** des méthodes ci-dessous.

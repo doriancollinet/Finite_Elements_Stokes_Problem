@@ -4,8 +4,8 @@ Ce dossier contient les supports pratiques pour les TPs du cours de méthode des
 Les TPs utilisent **Jupyter Notebook** pour une approche interactive (visualisation des maillages, solutions, etc.).
 
 ## Sommaire / Table of Contents
-- [Installation (Français)](#installation)
-- [English Section : Prerequisites & Setup](#️-prerequisites)
+- [Installation du TP (en français)](#installation)
+- [Installation du git : Prerequisites & Setup (in english)](#️-prerequisites)
 
 ## Installation
 
